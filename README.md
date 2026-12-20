@@ -5,13 +5,15 @@
 We extend Zixuan He's negative answer (2026, Theorem 1) to the merger question in Nadler's Remark 1 and §9.1 (arXiv:2610.02526v1, pp. 15 and 47) by counting the classes that remain after each depth. For jump bound m and 1≤ k≤ m, the first k completion counts distinguish exactly (m-k+2)(2^k-1)-k+1 classes. We determine their sizes by recording which prefix maxima are visible at depth k. The matrix of counts through depth k, including depth zero, has a minor of determinant one of order k+1.
 
 - PDF: [frozen public file](paper.pdf)
+- DOI: [https://doi.org/10.5281/zenodo.25440613](https://doi.org/10.5281/zenodo.25440613)
+- Concept DOI: [https://doi.org/10.5281/zenodo.25440612](https://doi.org/10.5281/zenodo.25440612)
 - License: CC-BY-4.0
 - Version: 2
 - Mathesis record: [nadler-2026-profile-future-count-equivalence](https://mathesis-omega-research.apps.chrono-ai.fun/papers/nadler-2026-profile-future-count-equivalence?version=2)
 
 ## How to cite
 
-Haobo Ma, Wenlin Zhang (2026). Counting classes in Nadler's profile problem by depth: An extension of Zixuan He's separation theorem. Mathesis, version 2. https://mathesis-omega-research.apps.chrono-ai.fun/papers/nadler-2026-profile-future-count-equivalence?version=2
+Haobo Ma, Wenlin Zhang (2026). Counting classes in Nadler's profile problem by depth: An extension of Zixuan He's separation theorem. Mathesis, version 2. https://doi.org/10.5281/zenodo.25440613
 
 ## Statement progress
 
