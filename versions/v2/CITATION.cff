@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this work, cite it."
+title: "Counting classes in Nadler's profile problem by depth: An extension of Zixuan He's separation theorem"
+authors:
+  - name: "Haobo Ma"
+  - name: "Wenlin Zhang"
+date-released: "2026-12-20"
+version: "2"
+url: "https://mathesis-omega-research.apps.chrono-ai.fun/papers/nadler-2026-profile-future-count-equivalence?version=2"
+license: "CC-BY-4.0"

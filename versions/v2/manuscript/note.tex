@@ -1,0 +1,294 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern,amsmath,amssymb,amsthm,booktabs,array}
+\usepackage[margin=1in]{geometry}
+\usepackage[colorlinks=true,allcolors=blue]{hyperref}
+\usepackage{xurl}
+\hypersetup{pdftitle={Counting classes in Nadler's profile problem by depth: An extension of Zixuan He's separation theorem},pdfauthor={Haobo Ma; Wenlin Zhang},pdfsubject={123-avoiding permutations with bounded adjacent differences; CC BY 4.0}}
+
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\newtheorem{conjecture}[theorem]{Conjecture}
+\newtheorem{example}[theorem]{Example}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+
+\title{Counting classes in Nadler's profile problem by depth\\
+\large An extension of Zixuan He's separation theorem}
+\author{Haobo Ma\\\small ChronoAI Pte Ltd, Singapore
+\and Wenlin Zhang\\\small National University of Singapore\\\small ChronoAI Pte Ltd, Singapore}
+\date{19 December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We extend Zixuan He's negative answer (2026, Theorem~1) to the
+merger question in Nadler's Remark~1 and \S9.1
+(arXiv:2610.02526v1, pp.~15 and~47) by counting the classes that
+remain after each depth. For jump bound $m$ and $1\le k\le m$, the
+first $k$ completion counts distinguish exactly
+$(m-k+2)(2^k-1)-k+1$ classes. We determine their sizes by recording
+which prefix maxima are visible at depth $k$. The matrix of counts
+through depth $k$, including depth zero, has a minor of determinant one
+of order $k+1$.
+\end{abstract}
+
+\section{Which profiles can be merged?}
+
+For a positive integer $m$, let $C_{n,m}$ consist of the permutations of
+$1,\ldots,n$ with no increasing subsequence of length three and with
+adjacent entries differing by at most $m$ in absolute value. Nadler
+\cite[Remark~1, p.~15]{N} writes that distinct profiles could
+\emph{have identical future counting behavior and, consequently, admit
+a further quotient}. Zixuan He \cite[Theorem~1, pp.~4--5]{H}
+showed that the first $m$ counts separate all profiles. We ask how
+many can still be merged if we stop earlier. For $m=4$ the successive
+numbers of classes are $5,11,19,27$.
+
+Children arise by inserting the next maximum. For $n\ge m+1$, if there are
+$\ell$ legal sites, they occur after $j=0,\ldots,\ell-1$ entries.
+The active profile of $\pi$ records the deficits
+$\omega=(d_1,\ldots,d_\ell)$ with $d_i=n-\pi_i$. We represent the dead
+state $\dagger$ by the empty list. By \cite[Definition~1, Theorem~2
+and Definition~6, pp.~8, 11 and 14]{N}, the state space $\Omega_m$
+consists of $\dagger$ and the following lists in $\{0,\ldots,m-1\}$:
+\begin{itemize}
+\item a nonempty strictly increasing list, or
+\item a nonempty strictly increasing list followed by its least missing
+nonnegative integer, provided this integer is smaller than the last
+entry of the increasing list.
+\end{itemize}
+
+Write $\operatorname{trim}_m$ for truncation just before the first $m$,
+leaving the list intact if $m$ is absent. Inserting a maximum at site
+$j$ gives the child
+\[
+ \Phi_{m,j}(\omega)=
+ \begin{cases}
+ \operatorname{trim}_m(0,d_1+1,\ldots,d_\ell+1), &j=0,\\
+ \operatorname{trim}_m(d_1+1,\ldots,d_j+1,0), &1\le j<\ell .
+ \end{cases}
+\]
+These maps preserve realizability, and different sites give distinct
+children \cite[Definitions~3--4, Proposition~2, Corollary~5 and
+Proposition~3, pp.~9--11 and 15--16]{N}.
+
+Let $F_t(\omega)$ count walks of length $t$ from $\omega$
+\cite[Definition~19, p.~43]{N}. Each site contributes once, so
+\begin{equation}\label{rec}
+ F_0(\omega)=1,\qquad
+ F_{t+1}(\omega)=\sum_{0\le j<\ell} F_t(\Phi_{m,j}(\omega)).
+\end{equation}
+The sum is empty at $\dagger$. In particular $F_1(\omega)=\ell$.
+
+\section{The first distinguishing depth}
+
+For $0\le b\le m$, let $L_b(\omega)$ be the length of the longest
+initial segment of $\omega$ with every entry strictly below $b$.
+In He's notation \cite[eqs.~(1)--(2), p.~3]{H},
+$L_{m-s}(\omega)=R_\omega(s)$. A history records the sites along a
+walk, in order. Write $W_t(\omega)$ for the set of length-$t$ histories,
+so $|W_t|=F_t$. By definition $L_m(\omega)=\ell$ and $L_0(\omega)=0$.
+
+\begin{lemma}[He's comparison]\label{main}
+For $1\le k\le m$, the vectors
+\[
+ (F_1,\ldots,F_k)\quad\text{and}\quad (L_m,L_{m-1},\ldots,L_{m-k+1})
+\]
+give the same lexicographic ordering, including ties, on $\Omega_m$.
+Their first differences occur at the same coordinate. At every earlier
+depth the histories agree, and at the first difference the smaller
+count corresponds to a proper subset of histories.
+For $k=m$ either vector determines the profile, and no shorter
+initial segment suffices.
+\end{lemma}
+
+\begin{proof}
+We give a recursive proof of the argument in
+\cite[\S4, p.~7 and Appendix~A, pp.~10--11]{H}.
+Consider a legal site $j$ and a threshold $1\le b\le m$.
+Set $u=L_{b-1}(\omega)$. Since trimming at $m$ leaves the prefix below
+$b$ unchanged, we have
+\begin{equation}\label{child}
+ L_b(\Phi_{m,j}(\omega))=g_j(u)=
+ \begin{cases}
+ u+1 & j=0,\\
+ j+1 & 1\le j\le u,\\
+ u & j>u .
+ \end{cases}
+\end{equation}
+Indeed, an old deficit survives the increment at threshold $b$ precisely
+when it was below $b-1$. At an internal site the new zero contributes
+exactly when all $j$ entries before it survive. Each $g_j$ is
+nondecreasing, and $g_0$ is strictly increasing.
+
+Let $0\le r<m$. Suppose $x,y$ agree in $L_{m-s}$ for $0\le s<r$, and
+$L_{m-r}(x)\le L_{m-r}(y)$. We prove by induction on $r$ that
+$W_{r+1}(x)\subseteq W_{r+1}(y)$, with equality exactly when the
+lengths at threshold $m-r$ agree. At $r=0$ this follows from the
+consecutive site indices. Otherwise the profiles have equal length.
+For each common site $j$, formula \eqref{child} gives agreement
+of the children at the first $r-1$ thresholds, followed by the same
+weak inequality at threshold $m-r+1$. Induction gives inclusion for
+the suffixes of length $r$ after $j$. If the parent lengths at the
+last threshold agree, every inclusion is equality. If they differ,
+the common starting length is positive and $j=0$ preserves strictness.
+Taking the union over the distinct first sites proves the induction.
+Applying this at each tie and at the first difference gives the ordering.
+
+To recover the profile, put $M_i=\max_{1\le h\le i}d_h$ for
+$1\le i\le L_m$. Then
+\[
+ M_i=\min\{b:1\le b\le m,\ L_b\ge i\}-1 .
+\]
+Every strict increase of the running maximum records the entry itself,
+as does the first position. A repeated maximum can occur only at the
+last position, where the preceding entries determine the least missing
+value. This also recovers the empty list when $L_m=0$.
+
+For $m\ge2$, the singletons $(1)$ and $(0)$ have equal lengths
+$L_b$ for $2\le b\le m$ but $L_1((1))=0<1=L_1((0))$. Thus $F_m$
+first separates them. For $m=1$, $\dagger$ and $(0)$ agree at depth
+zero and differ at depth one.
+\end{proof}
+
+\newpage
+\section{How many classes remain?}
+
+\begin{theorem}\label{classes}
+For $1\le k\le m$, the number of distinct vectors $(F_1,\ldots,F_k)$
+on $\Omega_m$ is
+\[
+ (m-k+2)(2^k-1)-k+1 .
+\]
+\end{theorem}
+
+\begin{proof}
+Set $q=m-k+1$. Knowing $L_m,\ldots,L_q$ is equivalent to knowing the
+list of $\max(q-1,M_i)$, since $L_b$ counts the terms below $b$ for
+$b\ge q$, and the reconstruction formula with $b\ge q$ recovers this
+list. Its initial block of $q-1$'s has length $a$ between $0$ and $q$,
+since the corresponding deficits are distinct and below $q$.
+The remaining entries form an increasing subset $S$ of
+$\{q,\ldots,m-1\}$ in sorted order, with a possible extra copy of its
+maximum at the end.
+
+Without that copy all $(q+1)2^{k-1}$ choices occur, by taking the
+first $a$ deficits to be $0,\ldots,a-1$ and then listing $S$.
+For a repeated high maximum we need $S\ne\varnothing$ and a missing
+deficit below $\max S$ before the last step. If $a<q$ a low deficit is
+missing. If $a=q$ the only failures are the $k-1$ sets
+$S=\{q,\ldots,h\}$ with $q\le h<m$. In every other case append the
+least missing deficit. This adds $(q+1)(2^{k-1}-1)-(k-1)$ lists.
+Lemma~\ref{main} now gives the formula.
+\end{proof}
+
+\begin{corollary}[Class sizes]\label{size}
+For a list that occurs with parameters $a,S$ as above, the number
+of profiles giving that list is
+\[
+ \begin{cases}
+ \binom qa & S\ne\varnothing,\\
+ 1 & S=\varnothing,\ a=0,\\
+ \binom{q+1}a-1 & S=\varnothing,\ a>0 .
+ \end{cases}
+\]
+\end{corollary}
+
+\begin{proof}
+If $S$ is nonempty the low entries precede a higher maximum and hence
+increase strictly. Choose any $a$ of the $q$ low values. The high part
+is fixed, including whether a final descent occurs. If required,
+the descent is forced and possible for every choice by the missing
+value criterion above. If $S$ is empty, $a=0$ gives the dead state.
+For $a>0$ there are $\binom qa$ increasing profiles. A descent adds
+$\binom q{a-1}-1$ choices, since precisely the initial segment of
+length $a-1$ fails to allow a descent. Pascal's identity gives the result.
+\end{proof}
+
+At $m=4$ and $k=3$ we have $q=2$. The list $(1,3,3)$ has
+$a=1$, $S=\{3\}$ and a repeated maximum. Its two profiles are
+$(0,3,1)$ and $(1,3,0)$. Both give $(L_4,L_3,L_2)=(3,1,1)$.
+Only the former has $L_1=1$, so the fourth count separates them.
+
+By Lemma~\ref{main}, two profiles in one class have identical legal
+histories through depth $k$. Thus the formula in Theorem~\ref{classes}
+is also the minimum number of labels from which to read these histories
+or the counts through that depth. Different vectors need different
+labels, and the vectors themselves suffice. At $k=m$ this recovers
+the $2^{m+1}-m-1$ profiles of \cite[Corollary~4, p.~14]{N}.
+
+\newpage
+\section{Independent columns of completion counts}
+
+A linear model can assign a vector to each profile and recover each count
+by a linear functional. The number of labels alone gives little information
+about the dimension of such a model.
+
+\begin{corollary}\label{rank}
+For $1\le k\le m$, the integer matrix
+\[
+ B_k=(F_t(\omega))_{\omega\in\Omega_m,\ 0\le t\le k}
+\]
+has a minor of order $k+1$ with determinant one. Consequently the least
+inner dimension of a factorization of $B_k$ over any field is $k+1$.
+\end{corollary}
+
+\begin{proof}
+Choose the rows in the order
+\[
+ \dagger,\ (m-1),\ (m-2),\ \ldots,\ (m-k).
+\]
+Number these from $0$ to $k$. Row zero is $(1,0,\ldots,0)$.
+Row one first exceeds row zero by one at depth one. For $2\le r\le k$,
+the singletons in rows $r-1,r$ have the same counts through depth $r-1$
+by Lemma~\ref{main}. At depth $r$ the difference is exactly one.
+
+Indeed, during the first $r-2$ front insertions the original deficit
+stays last and survives in both profiles. An internal insertion among
+the first $r-1$ steps discards that last entry at the first such step,
+giving identical children and hence identical later choices. After
+$r-1$ front insertions the new entries are $0,1,\ldots,r-2$.
+The old entry reaches $m$ in row $r-1$ and $m-1$ in row $r$.
+Thus precisely this history offers one extra site in row $r$.
+
+Subtract the preceding row from each row, proceeding from the bottom
+upward. The resulting upper triangular matrix has diagonal entries one.
+This proves the minor assertion, hence full column rank over every field.
+The factorization $B_k=B_k I_{k+1}$ attains the bound.
+\end{proof}
+
+The rows here correspond to individual starting profiles. For the
+single sequence of aggregate totals $|C_{n,m}|$, He
+\cite[Theorem~4, pp.~8--9]{H} gives a finite Hankel rank formula over
+the rationals and a bounded search for nonnegative integer realizations.
+Our minor gives no lower bound for that aggregate problem.
+
+\paragraph{Formal scope.}
+In \href{https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/Combinatorics/Nadler/NadlerProfiles.lean}{\texttt{NadlerProfiles.lean}},
+\texttt{paper\_walks\_prefix\_iff} identifies ties through each
+$k\le m$, \texttt{paper\_bounded\_equivalence\_iff} identifies ties
+through $m$ with profile equality, and \texttt{paper\_sharp} gives the
+singleton comparison for $m\ge2$. The comparison of site histories, the case $m=1$ of
+sharpness, Theorem~\ref{classes} and its consequences, including
+Corollaries~\ref{size} and~\ref{rank}, have written proofs.
+The accompanying \texttt{check.py} tests the formulas on finite examples.
+
+\begin{thebibliography}{9}
+\bibitem{H} Zixuan He, \emph{Minimal continuation profiles for
+pattern-avoiding Hamiltonian paths}, version 1.0, 30 November 2026.
+\href{https://worldresearchstate.com/research/papers/WRS-P000443/v/1/}{World Research State, WRS-P000443-v1}.
+\bibitem{N} Nathaniel Nadler, \emph{123-Avoiding permutations with an
+adjacency constraint}, 1 October 2026. \url{https://arxiv.org/abs/2610.02526v1}.
+\end{thebibliography}
+
+\smallskip
+\noindent\small Copyright \copyright\ 2026 Haobo Ma and Wenlin Zhang.
+Licensed under Creative Commons Attribution 4.0 International (CC BY 4.0).
+\end{document}
+

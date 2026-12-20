@@ -1,0 +1,152 @@
+{
+  "nodes": [
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s1",
+      "contributor": null,
+      "identity": "collected:nadler-2026-profile-future-count-equivalence:2:s1",
+      "kind": "paper",
+      "label": "Lemma",
+      "lean_source": {
+        "revision": "ee4601fbbbdee9b9942514460e812a4bc5b6a07b",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/Combinatorics/Nadler/NadlerProfiles.lean"
+      },
+      "lineage": "collected:nadler-2026-profile-future-count-equivalence:s1",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "nadler-2026-profile-future-count-equivalence",
+      "scope": "in_scope",
+      "statement": "For $1\\le k\\le m$, the vectors\n\\[\n (F_1,\\ldots,F_k)\\quad\\text{and}\\quad (L_m,L_{m-1},\\ldots,L_{m-k+1})\n\\]\ngive the same lexicographic ordering, including ties, on $\\Omega_m$.\nTheir first differences occur at the same coordinate. At every earlier\ndepth the histories agree, and at the first difference the smaller\ncount corresponds to a proper subset of histories.\nFor $k=m$ either vector determines the profile, and no shorter\ninitial segment suffices.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Counting classes in Nadler's profile problem by depth: An extension of Zixuan He's separation theorem",
+      "toolchain": null,
+      "version": 2,
+      "work": "nadler-2026-profile-future-count-equivalence"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s2",
+      "contributor": null,
+      "identity": "collected:nadler-2026-profile-future-count-equivalence:2:s2",
+      "kind": "paper",
+      "label": "Theorem",
+      "lean_source": {
+        "revision": "ee4601fbbbdee9b9942514460e812a4bc5b6a07b",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/Combinatorics/Nadler/NadlerProfiles.lean"
+      },
+      "lineage": "collected:nadler-2026-profile-future-count-equivalence:s2",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "nadler-2026-profile-future-count-equivalence",
+      "scope": "in_scope",
+      "statement": "For $1\\le k\\le m$, the number of distinct vectors $(F_1,\\ldots,F_k)$\non $\\Omega_m$ is\n\\[\n (m-k+2)(2^k-1)-k+1 .\n\\]",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Counting classes in Nadler's profile problem by depth: An extension of Zixuan He's separation theorem",
+      "toolchain": null,
+      "version": 2,
+      "work": "nadler-2026-profile-future-count-equivalence"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s3",
+      "contributor": null,
+      "identity": "collected:nadler-2026-profile-future-count-equivalence:2:s3",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "ee4601fbbbdee9b9942514460e812a4bc5b6a07b",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/Combinatorics/Nadler/NadlerProfiles.lean"
+      },
+      "lineage": "collected:nadler-2026-profile-future-count-equivalence:s3",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "nadler-2026-profile-future-count-equivalence",
+      "scope": "in_scope",
+      "statement": "For a list that occurs with parameters $a,S$ as above, the number\nof profiles giving that list is\n\\[\n \\begin{cases}\n \\binom qa & S\\ne\\varnothing,\\\\\n 1 & S=\\varnothing,\\ a=0,\\\\\n \\binom{q+1}a-1 & S=\\varnothing,\\ a>0 .\n \\end{cases}\n\\]",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Counting classes in Nadler's profile problem by depth: An extension of Zixuan He's separation theorem",
+      "toolchain": null,
+      "version": 2,
+      "work": "nadler-2026-profile-future-count-equivalence"
+    },
+    {
+      "attribution": null,
+      "authors": [
+        {
+          "affiliation": "ChronoAI Pte Ltd, Singapore",
+          "name": "Haobo Ma"
+        },
+        {
+          "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+          "name": "Wenlin Zhang"
+        }
+      ],
+      "claim": "s4",
+      "contributor": null,
+      "identity": "collected:nadler-2026-profile-future-count-equivalence:2:s4",
+      "kind": "paper",
+      "label": "Corollary",
+      "lean_source": {
+        "revision": "ee4601fbbbdee9b9942514460e812a4bc5b6a07b",
+        "url": "https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/Combinatorics/Nadler/NadlerProfiles.lean"
+      },
+      "lineage": "collected:nadler-2026-profile-future-count-equivalence:s4",
+      "macros": {},
+      "next_step": "Formalization work is coordinated through the shared requests.",
+      "proof_basis": null,
+      "proof_state": "preparing",
+      "receipt": null,
+      "record": "nadler-2026-profile-future-count-equivalence",
+      "scope": "in_scope",
+      "statement": "For $1\\le k\\le m$, the integer matrix\n\\[\n B_k=(F_t(\\omega))_{\\omega\\in\\Omega_m,\\ 0\\le t\\le k}\n\\]\nhas a minor of order $k+1$ with determinant one. Consequently the least\ninner dimension of a factorization of $B_k$ over any field is $k+1$.",
+      "status": "preparing",
+      "target_digest": null,
+      "title": "Counting classes in Nadler's profile problem by depth: An extension of Zixuan He's separation theorem",
+      "toolchain": null,
+      "version": 2,
+      "work": "nadler-2026-profile-future-count-equivalence"
+    }
+  ]
+}

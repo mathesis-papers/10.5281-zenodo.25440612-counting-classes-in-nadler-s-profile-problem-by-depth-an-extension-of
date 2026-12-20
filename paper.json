@@ -1,0 +1,69 @@
+{
+  "files": {
+    "pdf": {
+      "bytes": 70978,
+      "matches_public": true,
+      "path": "paper.pdf",
+      "public_sha256": "4dedd672faa35079da4e04c0a5a459401c07ec0e45eaa0c9407dab8a25ad3f76",
+      "sha256": "4dedd672faa35079da4e04c0a5a459401c07ec0e45eaa0c9407dab8a25ad3f76"
+    },
+    "source": {
+      "bytes": 7528,
+      "matches_public": true,
+      "path": "source.archive",
+      "public_sha256": "7d8d9a44c30e35797d992a92f1b4c4da0a7314339e75a51800a9bc841298a936",
+      "sha256": "7d8d9a44c30e35797d992a92f1b4c4da0a7314339e75a51800a9bc841298a936"
+    }
+  },
+  "source_identity": "Mathesis public projection",
+  "work": {
+    "abstract_text": "We extend Zixuan He's negative answer (2026, Theorem 1) to the merger question in Nadler's Remark 1 and §9.1 (arXiv:2610.02526v1, pp. 15 and 47) by counting the classes that remain after each depth. For jump bound m and 1≤ k≤ m, the first k completion counts distinguish exactly (m-k+2)(2^k-1)-k+1 classes. We determine their sizes by recording which prefix maxima are visible at depth k. The matrix of counts through depth k, including depth zero, has a minor of determinant one of order k+1.",
+    "authors": [
+      {
+        "affiliation": "ChronoAI Pte Ltd, Singapore",
+        "name": "Haobo Ma"
+      },
+      {
+        "affiliation": "National University of Singapore; ChronoAI Pte Ltd, Singapore",
+        "name": "Wenlin Zhang"
+      }
+    ],
+    "concept_doi": null,
+    "current_version": 2,
+    "doi": null,
+    "kind": "note",
+    "lean_source": {
+      "revision": "ee4601fbbbdee9b9942514460e812a4bc5b6a07b",
+      "url": "https://github.com/the-omega-institute/trureturing/blob/ee4601fbbbdee9b9942514460e812a4bc5b6a07b/D5/S3/Combinatorics/Nadler/NadlerProfiles.lean"
+    },
+    "license": "CC-BY-4.0",
+    "msc": [],
+    "pdf": {
+      "bytes": 70978,
+      "sha256": "4dedd672faa35079da4e04c0a5a459401c07ec0e45eaa0c9407dab8a25ad3f76",
+      "url": "/api/v1/collected-papers/nadler-2026-profile-future-count-equivalence/files/pdf?version=2"
+    },
+    "previous_version": null,
+    "publication": "public",
+    "published_on": "2026-12-20T06:24:01.373293110Z",
+    "record": "nadler-2026-profile-future-count-equivalence",
+    "repository_name": "10.5281-zenodo.25440612-counting-classes-in-nadler-s-profile-problem-by-depth-an-extension-of",
+    "source": {
+      "bytes": 7528,
+      "sha256": "7d8d9a44c30e35797d992a92f1b4c4da0a7314339e75a51800a9bc841298a936",
+      "url": "/api/v1/collected-papers/nadler-2026-profile-future-count-equivalence/files/source?version=2"
+    },
+    "title": "Counting classes in Nadler's profile problem by depth: An extension of Zixuan He's separation theorem",
+    "versions": [
+      {
+        "changelog": null,
+        "previous_version": null,
+        "published_on": "2026-12-20T06:24:01.373293110Z",
+        "revision": "2",
+        "version": 2,
+        "version_label": null
+      }
+    ],
+    "work": "nadler-2026-profile-future-count-equivalence"
+  }
+}
